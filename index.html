@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Home Minimalis & Modern</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Pengaturan Dasar */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #555;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover {
+            color: #007bff;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: url('https://via.placeholder.com/1500x800/2c3e50/ecf0f1?text=Tampilan+Utama') no-repeat center center/cover;
+            color: #fff;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: #007bff;
+            color: #fff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Bagian Konten */
+        section {
+            padding: 60px 50px;
+            text-align: center;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .about-section, .services-section {
+            background-color: #fff;
+            margin: 30px 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .service-item {
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">Logo Anda</div>
+            <nav class="nav">
+                <a href="#">Beranda</a>
+                <a href="#">Tentang Kami</a>
+                <a href="#">Layanan</a>
+                <a href="#">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Desain Digital Inovatif untuk Masa Depan Bisnismu</h1>
+            <p>Kami menciptakan solusi kreatif yang mendorong pertumbuhan dan inovasi.</p>
+            <a href="#" class="cta-button">Pelajari Lebih Lanjut</a>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h2>Siapa Kami?</h2>
+            <p>Kami adalah tim yang berdedikasi untuk menciptakan pengalaman digital yang luar biasa melalui desain yang elegan dan pengembangan yang efisien. Misi kami adalah membantu bisnis Anda terhubung dengan audiensnya melalui solusi web yang modern dan responsif.</p>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <h2>Layanan Unggulan</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>Desain UI/UX</h3>
+                    <p>Membuat antarmuka yang intuitif dan menarik agar pengguna mudah berinteraksi.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Pengembangan Web</h3>
+                    <p>Membangun website yang cepat, aman, dan responsif di berbagai perangkat.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Strategi Digital</h3>
+                    <p>Membantu bisnis Anda berkembang secara online melalui perencanaan yang matang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Nama Perusahaan. Hak Cipta Dilindungi.</p>
+    </footer>
+</body>
+</html>
